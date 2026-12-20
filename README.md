@@ -1,8 +1,8 @@
 # 2027 测试实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的测试方向的实习岗位，共 63 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的实习岗位，共 62 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_qa_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -50,7 +50,7 @@
 
 ## 目录
 
-- [测试开发](#测试开发)（23）
+- [测试开发](#测试开发)（22）
 - [软件测试](#软件测试)（14）
 - [功能测试](#功能测试)（8）
 - [自动化测试](#自动化测试)（5）
@@ -86,7 +86,6 @@
 | 字节跳动 | Agent开发实习生 - Seed 产品研发质量效能 | 杭州、上海、深圳 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1184684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
 | 小米 | 嵌入式测试开发工程师实习生 | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1182563.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
 | 网易互娱 | 游戏测试开发工程师 | 杭州、上海、广州 | 2026-11-23 | — | [投递](https://jinliqiuzhi.com/jobs/1168290.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
-| 快手 | 测试开发实习生-【海外】 | 北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1159112.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91) |
 
 ## 软件测试
 
