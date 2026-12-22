@@ -1,8 +1,8 @@
 # 2027 测试实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的测试方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **62** 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **64** 个，每天自动更新。
 
-最近更新：**2026-12-21**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-22**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>62</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">锦鲤求职 · 测试实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>64</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">锦鲤求职 · 测试实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">
@@ -30,7 +30,7 @@
 
 ## 目录
 
-- [测试开发](#测试开发)（22）
+- [测试开发](#测试开发)（24）
 - [软件测试](#软件测试)（14）
 - [功能测试](#功能测试)（8）
 - [自动化测试](#自动化测试)（5）
@@ -44,6 +44,8 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **卧安机器人** | **[测试开发实习生（智能硬件方向）](https://jinliqiuzhi.com/jobs/1219420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91)** | 深圳 | 2026-12-21 | — |
+| **德赛西威** | **[AI平台测试开发实习生(MaaS/AIAgent方向)](https://jinliqiuzhi.com/jobs/1217952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-21 | — |
 | **小米** | **[智能座舱测试开发实习生](https://jinliqiuzhi.com/jobs/1213541.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91)** | 南京 | 2026-12-17 | — |
 | ↳ | **[低压系统测试开发实习生](https://jinliqiuzhi.com/jobs/1213542.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91)** | 南京 | 2026-12-17 | — |
 | **Momenta** | **[底软测试开发实习生](https://jinliqiuzhi.com/jobs/1213588.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-17 | — |
