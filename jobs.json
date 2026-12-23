@@ -1,7 +1,348 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1220935,
+      "title": "测试实习生（D111951）",
+      "company": "作业帮",
+      "brand": "作业帮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/5445f809-c4df-4304-918d-651673f28049",
+      "status": "open",
+      "cities": [],
+      "locations": [],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "功能测试",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机相关专业在读，实习时长不少于3个月，每周5天；",
+      "major_requirement": "计算机相关专业在读",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "代码基础",
+        "Go/Python/JavaScript等主流语言"
+      ],
+      "posted_at": "2026-12-22T07:44:29",
+      "first_seen_at": "2026-12-22T20:44:22.549964",
+      "last_seen_at": "2026-12-22T20:46:21.391432"
+    },
+    {
+      "id": 1220939,
+      "title": "测试实习生（D111930）",
+      "company": "作业帮",
+      "brand": "作业帮",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gj1FU4umxD84kiLPn4aFU2i.png",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/zuoyebang/41328#/job/ce138fc1-9904-455b-8b40-0980bc1986b6",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "教育/科研"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": "计算机相关专业在读，实习时长不少于3个月，每周5天",
+      "major_requirement": "计算机相关专业在读，实习时长不少于3个月，每周5天",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "代码基础",
+        "Go/Python/PHP/JavaScript等主流语言中的一种"
+      ],
+      "posted_at": "2026-12-22T02:36:09",
+      "first_seen_at": "2026-12-22T20:44:22.549964",
+      "last_seen_at": "2026-12-22T20:46:19.862337"
+    },
+    {
+      "id": 1219997,
+      "title": "测试开发实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/campus/position/7722029281966573834/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：电子信息、自动化、计算机软件、软件工程、通信工程等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python语言",
+        "linux系统操作指令",
+        "基本硬件原理"
+      ],
+      "posted_at": "2026-12-21T23:38:53.268000",
+      "first_seen_at": "2026-12-22T19:20:07.545003",
+      "last_seen_at": "2026-12-22T19:21:23.038055"
+    },
+    {
+      "id": 1219947,
+      "title": "测试开发实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/intern/position/7722029281966573834/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：电子信息、自动化、计算机软件、软件工程、通信工程等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python语言",
+        "linux系统操作指令",
+        "基本硬件原理",
+        "单片机（如STM32、NXP等）或开发板调试方法",
+        "AI 编程"
+      ],
+      "posted_at": "2026-12-21T23:38:53.268000",
+      "first_seen_at": "2026-12-22T19:19:32.875833",
+      "last_seen_at": "2026-12-22T19:20:16.360186"
+    },
+    {
+      "id": 1219938,
+      "title": "测试开发实习生",
+      "company": "Momenta",
+      "brand": "Momenta",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://momenta.jobs.feishu.cn/campus/position/7722029281966573834/detail",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "电子信息类",
+        "通信工程",
+        "自动化",
+        "软件工程"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "专业要求：电子信息、自动化、计算机软件、软件工程、通信工程等专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "有一定的代码开发经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Python语言",
+        "linux系统操作指令",
+        "基本硬件原理",
+        "单片机（如STM32、NXP等）或开发板调试方法",
+        "AI 编程"
+      ],
+      "posted_at": "2026-12-21T23:38:53.268000",
+      "first_seen_at": "2026-12-22T19:19:30.695335",
+      "last_seen_at": "2026-12-22T19:42:27.792546"
+    },
+    {
+      "id": 1220768,
+      "title": "全栈项目实习生",
+      "company": "美团",
+      "brand": "美团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://zhaopin.meituan.com/web/position/detail?jobUnionId=5016706665",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "测试开发",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "计算机相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文档表达能力",
+        "自动化测试工具或框架，如 Selenium、Appium 等",
+        "基本的编程能力"
+      ],
+      "posted_at": "2026-12-21T18:03:35",
+      "first_seen_at": "2026-12-22T20:27:18.934545",
+      "last_seen_at": "2026-12-22T20:28:34.629404"
+    },
     {
       "id": 1219420,
       "title": "测试开发实习生（智能硬件方向）",
@@ -68,14 +409,14 @@
       ],
       "posted_at": "2026-12-21T10:42:01",
       "first_seen_at": "2026-12-21T22:26:45.866522",
-      "last_seen_at": "2026-12-21T22:27:49.060477"
+      "last_seen_at": "2026-12-22T22:25:33.250327"
     },
     {
       "id": 1217952,
       "title": "AI平台测试开发实习生(MaaS/AIAgent方向)",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -136,14 +477,14 @@
       ],
       "posted_at": "2026-12-20T18:32:55.168000",
       "first_seen_at": "2026-12-21T19:37:39.146980",
-      "last_seen_at": "2026-12-21T19:38:36.497117"
+      "last_seen_at": "2026-12-22T19:37:23.397116"
     },
     {
       "id": 1216393,
       "title": "Hefei_Test Intern_43010083",
       "company": "大众酷翼（北京）科技有限公司",
       "brand": "大众酷翼科技",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YsBA24pHfYiZKmZKXmLlV.png",
       "company_tags": [
         "foreign"
       ],
@@ -202,7 +543,7 @@
       ],
       "posted_at": "2026-12-18T05:06:39",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-21T21:05:13.376455"
+      "last_seen_at": "2026-12-22T20:59:04.389007"
     },
     {
       "id": 1213912,
@@ -272,14 +613,14 @@
       ],
       "posted_at": "2026-12-17T02:12:21",
       "first_seen_at": "2026-12-17T19:31:17.188970",
-      "last_seen_at": "2026-12-21T20:50:43.643004"
+      "last_seen_at": "2026-12-22T20:58:23.501003"
     },
     {
       "id": 1213541,
       "title": "智能座舱测试开发实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -331,14 +672,14 @@
       ],
       "posted_at": "2026-12-17T00:35:55.623000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1213542,
       "title": "低压系统测试开发实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -395,7 +736,7 @@
       ],
       "posted_at": "2026-12-17T00:35:50.484000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1213588,
@@ -460,7 +801,7 @@
       ],
       "posted_at": "2026-12-16T19:41:18.211000",
       "first_seen_at": "2026-12-17T19:19:39.756672",
-      "last_seen_at": "2026-12-21T19:22:08.981968"
+      "last_seen_at": "2026-12-22T19:20:07.545003"
     },
     {
       "id": 1213553,
@@ -526,78 +867,14 @@
       ],
       "posted_at": "2026-12-16T19:41:18.211000",
       "first_seen_at": "2026-12-17T19:19:15.391385",
-      "last_seen_at": "2026-12-21T19:21:35.789729"
-    },
-    {
-      "id": 1213551,
-      "title": "底软测试开发实习生",
-      "company": "Momenta",
-      "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://momenta.jobs.feishu.cn/campus/position/7720111817003354422/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "自动化",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "专业要求:电子信息、自动化、计算机软件、软件工程、通信工程等专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C/C++/Python等至少一种开发语言",
-        "嵌入式操作系统(如FreeRTOS、RT-Thread等)",
-        "常用的操作指令",
-        "常见嵌入式开发工具链(如Keil、IAR、GCC等)",
-        "SSPI、I2C、CAN、UART等通信协议",
-        "基本硬件原理",
-        "单片机(如STM32、NXP等)或开发板调试方法"
-      ],
-      "posted_at": "2026-12-16T19:41:18.211000",
-      "first_seen_at": "2026-12-17T19:19:13.478100",
-      "last_seen_at": "2026-12-21T19:21:33.739299"
+      "last_seen_at": "2026-12-22T19:19:32.875833"
     },
     {
       "id": 1213000,
       "title": "实习-力传感器测试工程师",
       "company": "曦诺未来",
       "brand": "曦诺未来",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1usUfv3ptci42UihvUesgAc.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/31KhLr4mxZEW16cQKL2ccMQR.png",
       "company_tags": [],
       "url": "https://xynovatech.zhiye.com/intern/detail?jobAdId=cf3e399a-5d55-491b-bf78-7557e6cef069",
       "status": "open",
@@ -650,14 +927,14 @@
       ],
       "posted_at": "2026-12-16T06:22:35",
       "first_seen_at": "2026-12-16T22:28:44.273978",
-      "last_seen_at": "2026-12-21T22:36:32.062340"
+      "last_seen_at": "2026-12-22T22:34:39.368958"
     },
     {
       "id": 1212637,
       "title": "自动驾驶软件测试实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -705,14 +982,14 @@
       "skills": [],
       "posted_at": "2026-12-15T19:32:39",
       "first_seen_at": "2026-12-16T21:00:22.910638",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1209972,
       "title": "自动驾驶软件测试实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -763,14 +1040,14 @@
       ],
       "posted_at": "2026-12-14T19:27:22",
       "first_seen_at": "2026-12-15T20:34:56.473923",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1206190,
       "title": "产品经理实习生（财税方向）",
       "company": "浪潮",
       "brand": "浪潮",
-      "company_logo_url": "https://inspur.com/uiFramework/images/huilan.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3PM0Mw2rizfr3oH7Ny6AASk.png",
       "company_tags": [
         "listed"
       ],
@@ -818,14 +1095,14 @@
       ],
       "posted_at": "2026-12-14T09:09:00",
       "first_seen_at": "2026-12-14T19:00:59.616549",
-      "last_seen_at": "2026-12-21T19:01:07.172670"
+      "last_seen_at": "2026-12-22T19:01:09.971975"
     },
     {
       "id": 1207675,
       "title": "日常实习-测试开发实习生-自动驾驶【MJ021032】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -890,7 +1167,7 @@
       ],
       "posted_at": "2026-12-14T06:23:28",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1208313,
@@ -959,14 +1236,14 @@
       ],
       "posted_at": "2026-12-14T05:48:59",
       "first_seen_at": "2026-12-14T22:13:40.525687",
-      "last_seen_at": "2026-12-21T22:10:22.860750"
+      "last_seen_at": "2026-12-22T22:08:56.398083"
     },
     {
       "id": 1207120,
       "title": "千问办公-Agent评测实习生",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1034,7 +1311,7 @@
       ],
       "posted_at": "2026-12-14T01:44:47",
       "first_seen_at": "2026-12-14T19:54:55.787262",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1205104,
@@ -1097,14 +1374,14 @@
       ],
       "posted_at": "2026-12-11T05:43:19",
       "first_seen_at": "2026-12-11T20:57:56.349509",
-      "last_seen_at": "2026-12-21T20:07:01.094210"
+      "last_seen_at": "2026-12-22T20:04:45.438588"
     },
     {
       "id": 1204886,
       "title": "AI产品研发实习生",
       "company": "希音",
       "brand": "希音",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4mYFjz2SZsjp19OI3U1gRcPl.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2h3F0V2C189x2I7PAR4pliUt.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1166,14 +1443,14 @@
       ],
       "posted_at": "2026-12-11T05:43:19",
       "first_seen_at": "2026-12-11T20:34:50.541255",
-      "last_seen_at": "2026-12-21T20:52:49.375637"
+      "last_seen_at": "2026-12-22T20:39:16.560845"
     },
     {
       "id": 1205785,
       "title": "27届实验测试实习生（软件测试方向）(J19384)",
       "company": "迈瑞医疗",
       "brand": "迈瑞医疗",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3UBc1G2LxvvR3AGR2N4bQlwu.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Hr3ZTxsc4CQs4Op1Z18fO.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -1229,14 +1506,14 @@
       ],
       "posted_at": "2026-12-11T03:47:09",
       "first_seen_at": "2026-12-12T03:10:00.306541",
-      "last_seen_at": "2026-12-21T22:04:32.402347"
+      "last_seen_at": "2026-12-22T22:04:51.163764"
     },
     {
       "id": 1204544,
       "title": "自动泊车仿真与数据工具开发实习生",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -1293,14 +1570,14 @@
       ],
       "posted_at": "2026-12-10T19:23:05.989000",
       "first_seen_at": "2026-12-11T19:52:55.390422",
-      "last_seen_at": "2026-12-21T19:37:39.146980"
+      "last_seen_at": "2026-12-22T19:37:23.397116"
     },
     {
       "id": 1204662,
       "title": "游戏测试工程师（模拟生活类）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1350,14 +1627,14 @@
       ],
       "posted_at": "2026-12-10T19:16:36",
       "first_seen_at": "2026-12-11T20:04:51.614025",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1205079,
       "title": "AI软件测试工程师（实习）",
       "company": "超聚变",
       "brand": "超聚变",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1TzIk93Rcr2J31fDiE2hn5Hr.webp",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2ALuK74spr6S14KU8A3AJHm9.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -1394,14 +1671,14 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-21T19:50:57.854493"
+      "last_seen_at": "2026-12-22T20:34:52.418775"
     },
     {
       "id": 1209339,
       "title": "冬季实习-测试工厂（解决方案)实习生",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -1462,14 +1739,14 @@
       ],
       "posted_at": "2026-12-09T22:05:01.232000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-21T19:25:53.788759"
+      "last_seen_at": "2026-12-22T19:23:53.225550"
     },
     {
       "id": 1209110,
       "title": "冬季实习-测试工厂（解决方案)实习生",
       "company": "蔚来",
       "brand": "蔚来",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2bm5St1pv6qj39AbO72pQuUH.png",
       "company_tags": [
         "listed"
       ],
@@ -1532,7 +1809,7 @@
       ],
       "posted_at": "2026-12-09T22:05:01.232000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-21T19:25:02.393385"
+      "last_seen_at": "2026-12-22T19:23:02.636438"
     },
     {
       "id": 1201657,
@@ -1594,14 +1871,14 @@
       ],
       "posted_at": "2026-12-09T19:25:04.816000",
       "first_seen_at": "2026-12-10T19:08:13.594649",
-      "last_seen_at": "2026-12-21T19:07:08.629965"
+      "last_seen_at": "2026-12-22T19:05:04.656987"
     },
     {
       "id": 1200584,
       "title": "日常实习-测试开发实习生-自动驾驶【MJ021006】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1658,14 +1935,14 @@
       ],
       "posted_at": "2026-12-09T10:04:12",
       "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1200585,
       "title": "日常实习-测试开发实习生-国际化事业群【MJ021005】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1728,14 +2005,14 @@
       ],
       "posted_at": "2026-12-09T07:36:33",
       "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1199241,
       "title": "研发-座舱软件质量实习生",
       "company": "东风汽车集团股份有限公司奕派汽车科技分公司",
       "brand": "东风汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Kkc6Q1UHNJF2R5Eqq3lmL8b.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1GVlc543vl2u1yFDaS3te0Xc.png",
       "company_tags": [
         "listed"
       ],
@@ -1777,7 +2054,7 @@
       ],
       "posted_at": "2026-12-09T06:58:11",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-21T19:28:40.700407"
+      "last_seen_at": "2026-12-22T19:26:38.936535"
     },
     {
       "id": 1196364,
@@ -1830,14 +2107,14 @@
       ],
       "posted_at": "2026-12-08T02:23:31.139000",
       "first_seen_at": "2026-12-08T19:01:26.101340",
-      "last_seen_at": "2026-12-21T19:01:46.768129"
+      "last_seen_at": "2026-12-22T19:01:53.544275"
     },
     {
       "id": 1198488,
       "title": "游戏测试工程师（日常实习生）",
       "company": "网易",
       "brand": "网易",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/MDkQE2BqUzZ1hTvsK1QRk8p.png",
       "company_tags": [
         "internet",
         "listed"
@@ -1886,14 +2163,14 @@
       ],
       "posted_at": "2026-12-08T02:13:42",
       "first_seen_at": "2026-12-08T21:01:39.175527",
-      "last_seen_at": "2026-12-21T21:02:23.740994"
+      "last_seen_at": "2026-12-22T21:04:24.408932"
     },
     {
       "id": 1197860,
       "title": "日常实习生-智能体合规评测",
       "company": "阿里巴巴",
       "brand": "阿里巴巴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PqUqJHKy2915gkQT3ERVKD.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3f1YCQ2PACF4pahkiDTxY4.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -1966,7 +2243,7 @@
       ],
       "posted_at": "2026-12-08T02:00:19",
       "first_seen_at": "2026-12-08T20:21:57.672192",
-      "last_seen_at": "2026-12-21T19:54:58.338691"
+      "last_seen_at": "2026-12-22T19:46:44.663165"
     },
     {
       "id": 1196579,
@@ -2037,14 +2314,14 @@
       ],
       "posted_at": "2026-12-08T00:29:44.440000",
       "first_seen_at": "2026-12-08T19:10:14.548674",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1196122,
       "title": "支付测试实习生-【电商】",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2095,144 +2372,14 @@
       ],
       "posted_at": "2026-12-07T02:19:32",
       "first_seen_at": "2026-12-07T21:09:58.591318",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
-    },
-    {
-      "id": 1194787,
-      "title": "OTF-OTP 测试平台开发实习生",
-      "company": "Momenta",
-      "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://momenta.jobs.feishu.cn/campus/position/7716478701893945627/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息工程",
-        "通信工程",
-        "自动化",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "本科及以上学历（在读或应届毕业生）",
-      "major_requirement": "计算机科学与技术、软件工程、电子信息工程、自动化、通信工程等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "至少一种编程语言（Python/TypeScript/JavaScript 优先）",
-        "基本的数据结构和算法",
-        "Linux 系统基本操作",
-        "Shell/Bash 脚本编写",
-        "Git 版本控制工具",
-        "代码风格和软件工程思维",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-12-07T00:41:36.369000",
-      "first_seen_at": "2026-12-07T19:29:59.236440",
-      "last_seen_at": "2026-12-21T19:22:08.981968"
-    },
-    {
-      "id": 1194762,
-      "title": "OTF-OTP 测试平台开发实习生",
-      "company": "Momenta",
-      "brand": "Momenta",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/gS5BVCmDJM35auMM17pD6z.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://momenta.jobs.feishu.cn/intern/position/7716478701893945627/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息工程",
-        "通信工程",
-        "自动化",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "本科及以上学历（在读或应届毕业生）",
-      "major_requirement": "计算机科学与技术、软件工程、电子信息工程、自动化、通信工程等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "至少一种编程语言",
-        "基本的数据结构和算法",
-        "Linux 系统基本操作",
-        "Shell/Bash 脚本编写",
-        "Git 版本控制工具",
-        "代码风格和软件工程思维",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-12-07T00:41:36.369000",
-      "first_seen_at": "2026-12-07T19:29:42.613910",
-      "last_seen_at": "2026-12-21T19:21:35.789729"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1193047,
       "title": "日常实习-前端研发实习生-国际事业群【MJ020966】",
       "company": "滴滴",
       "brand": "滴滴",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2289,74 +2436,14 @@
       ],
       "posted_at": "2026-12-04T06:16:48",
       "first_seen_at": "2026-12-04T20:45:58.042711",
-      "last_seen_at": "2026-12-21T20:40:41.637547"
-    },
-    {
-      "id": 1193526,
-      "title": "测试实习生",
-      "company": "锐明技术",
-      "brand": "锐明技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1W2mMm1fdWzc4fNhlJ4zLfxe.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://streamax.zhiye.com/intern/detail?jobAdId=00be736b-fbe3-45ba-b3f8-e88d44e6d3ca",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "电子信息类",
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "2027年或2028年毕业的同学，大专及以上学历，计算机、通讯、电子信息相关专业；",
-      "major_requirement": "大专及以上学历，计算机、通讯、电子信息相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027,
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 200,
-      "salary_max": 200,
-      "skills": [
-        "计算机",
-        "基础测试理论"
-      ],
-      "posted_at": "2026-12-04T01:54:23",
-      "first_seen_at": "2026-12-04T21:49:10.326666",
-      "last_seen_at": "2026-12-21T22:10:22.860750"
+      "last_seen_at": "2026-12-22T20:44:22.476238"
     },
     {
       "id": 1193845,
       "title": "底盘电控悬架软件开发实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2407,7 +2494,7 @@
       ],
       "posted_at": "2026-12-03T21:34:38.623000",
       "first_seen_at": "2026-12-05T19:29:22.087482",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1192430,
@@ -2457,14 +2544,14 @@
       "skills": [],
       "posted_at": "2026-12-03T19:52:12.275000",
       "first_seen_at": "2026-12-04T19:55:24.439928",
-      "last_seen_at": "2026-12-21T19:39:29.979879"
+      "last_seen_at": "2026-12-22T19:39:24.530640"
     },
     {
       "id": 1184326,
       "title": "AI质检实习生",
       "company": "趣丸",
       "brand": "趣丸",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lXBRz3YEXeD2t7rpJ1fua3i.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3nTUXM3rAiMw43YahK27z0i5.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2511,14 +2598,14 @@
       "skills": [],
       "posted_at": "2026-12-03T07:20:08",
       "first_seen_at": "2026-12-03T16:08:00.479057",
-      "last_seen_at": "2026-12-21T21:15:37.936464"
+      "last_seen_at": "2026-12-22T21:07:47.611703"
     },
     {
       "id": 1190240,
       "title": "音频评测实习生",
       "company": "快手",
       "brand": "快手",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1kD1Oc2fLGPt3wNq581rVHLT.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -2577,14 +2664,14 @@
       ],
       "posted_at": "2026-12-03T04:49:23",
       "first_seen_at": "2026-12-03T18:43:02.105825",
-      "last_seen_at": "2026-12-21T20:35:14.272639"
+      "last_seen_at": "2026-12-22T19:06:59.087338"
     },
     {
       "id": 1186532,
       "title": "2026 Intern(6 months)-Power Test Engineer",
       "company": "Qualcomm China",
       "brand": "Qualcomm China",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/338inZ1Nc05n1e8mEa22FFpD.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3zoJOp3DQ4CQnpTkA2xAlS9.png",
       "company_tags": [
         "foreign"
       ],
@@ -2638,14 +2725,14 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:49:41.334451",
-      "last_seen_at": "2026-12-21T19:45:26.124910"
+      "last_seen_at": "2026-12-22T19:44:25.773902"
     },
     {
       "id": 1185667,
       "title": "测试开发实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2694,14 +2781,14 @@
       ],
       "posted_at": "2026-12-02T05:03:41.049000",
       "first_seen_at": "2026-12-03T16:29:29.959309",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1187435,
       "title": "【Intern】AI测试与评测实习生",
       "company": "安徽均胜汽车",
       "brand": "安徽均胜汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn"
       ],
@@ -2751,7 +2838,74 @@
       ],
       "posted_at": "2026-12-02T01:42:40",
       "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
+    },
+    {
+      "id": 1219680,
+      "title": "【实习】模型真机部署测试实习生",
+      "company": "众擎机器人",
+      "brand": "众擎机器人",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2tiJw54DAmbH2hci9T4hjdJM.png",
+      "company_tags": [
+        "unicorn",
+        "foreign",
+        "ai_startup"
+      ],
+      "url": "https://dx3a2bminsq.jobs.feishu.cn/934647/position/7714554772720339236/detail",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "测试",
+      "category_l3": "软件测试",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "机械工程",
+        "电子信息类",
+        "自动化",
+        "机器人工程",
+        "计算机类",
+        "计算机科学与技术"
+      ],
+      "graduation_requirement": "本科及以上学历在读，机器人、自动化、计算机、电子信息、机械工程等相关专业，大三或者研一，28届以后毕业的同学优先（非校招岗）",
+      "major_requirement": "机器人、自动化、计算机、电子信息、机械工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Linux 操作系统",
+        "Python 编程能力",
+        "深度学习模型部署",
+        "机器人系统调试经验",
+        "模型推理及机器人软硬件交互的基本流程",
+        "问题分析与排查能力"
+      ],
+      "posted_at": "2026-12-01T21:45:17.098000",
+      "first_seen_at": "2026-12-22T19:07:02.071404",
+      "last_seen_at": "2026-12-22T20:04:45.451151"
     },
     {
       "id": 1184677,
@@ -2824,14 +2978,14 @@
       ],
       "posted_at": "2026-12-01T20:47:04.785000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1186359,
       "title": "Test Engineer Intern",
       "company": "英飞凌",
       "brand": "英飞凌",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1EDzkc3sDZNC3Cwr4A3H0Ezk.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2b2QQi38waad1KJ5X1k7kes.png",
       "company_tags": [
         "foreign"
       ],
@@ -2882,14 +3036,14 @@
       ],
       "posted_at": "2026-12-01T19:08:44",
       "first_seen_at": "2026-12-03T16:42:36.263515",
-      "last_seen_at": "2026-12-21T19:39:57.411406"
+      "last_seen_at": "2026-12-22T19:37:39.919758"
     },
     {
       "id": 1187714,
       "title": "软件测试实习生",
       "company": "汽车之家",
       "brand": "汽车之家",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3lIMCE32ZoHamCQEe4etPVE.png",
       "company_tags": [
         "internet",
         "listed"
@@ -2936,7 +3090,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:46:52.091713",
-      "last_seen_at": "2026-12-21T20:11:03.543417"
+      "last_seen_at": "2026-12-22T20:11:02.990030"
     },
     {
       "id": 1184684,
@@ -3013,14 +3167,14 @@
       ],
       "posted_at": "2026-12-01T00:06:50.731000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-21T19:10:16.289244"
+      "last_seen_at": "2026-12-22T19:12:42.090862"
     },
     {
       "id": 1189301,
       "title": "自动驾驶QA实习生",
       "company": "美团",
       "brand": "美团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1AB4jd21TZZA199bFrzRlf.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3cAZJK1BQ1LPpEMFi4eaXWh.png",
       "company_tags": [
         "internet",
         "unicorn",
@@ -3075,78 +3229,14 @@
       "skills": [],
       "posted_at": "2026-11-30T23:20:09",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-21T20:51:18.759543"
-    },
-    {
-      "id": 1195100,
-      "title": "AI测试开发实习生（28届）",
-      "company": "心动网络",
-      "brand": "心动网络",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Af8p84bKSN62eQabu4r6FEa.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xd.jobs.feishu.cn/117745/position/7714217611898226971/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "AI测试开发实习生（28届）",
-      "major_requirement": "计算机或相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "AI 编程工具（Claude Code/Codex/Cursor 等）",
-        "读代码",
-        "查日志",
-        "写修复",
-        "判断 AI 结论对错",
-        "Git",
-        "Node.js/TypeScript 大型项目",
-        "TypeScript",
-        "React"
-      ],
-      "posted_at": "2026-11-30T22:27:01.619000",
-      "first_seen_at": "2026-12-07T19:50:31.224123",
-      "last_seen_at": "2026-12-21T19:36:01.219645"
+      "last_seen_at": "2026-12-22T20:27:18.934545"
     },
     {
       "id": 1183187,
       "title": "【Intern】软件实习工程师",
       "company": "安徽均胜汽车",
       "brand": "安徽均胜汽车",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
       "company_tags": [
         "unicorn"
       ],
@@ -3193,14 +3283,14 @@
       ],
       "posted_at": "2026-11-30T12:13:03",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-21T19:53:02.612564"
+      "last_seen_at": "2026-12-22T19:51:06.418509"
     },
     {
       "id": 1182563,
       "title": "嵌入式测试开发工程师实习生",
       "company": "小米集团",
       "brand": "小米",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4nCdZL3mLaXx3Q6GZX2cQiEL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wbcHR3w5Opv2bfGSk2oJkZq.png",
       "company_tags": [
         "internet",
         "listed"
@@ -3261,7 +3351,7 @@
       ],
       "posted_at": "2026-11-30T03:39:26.633000",
       "first_seen_at": "2026-11-30T21:00:02.067114",
-      "last_seen_at": "2026-12-21T19:21:31.653742"
+      "last_seen_at": "2026-12-22T19:19:09.584974"
     },
     {
       "id": 1178772,
@@ -3324,7 +3414,7 @@
       ],
       "posted_at": "2026-11-27T11:40:33",
       "first_seen_at": "2026-11-27T21:32:29.835679",
-      "last_seen_at": "2026-12-21T20:34:57.968583"
+      "last_seen_at": "2026-12-22T20:29:10.657758"
     },
     {
       "id": 1178773,
@@ -3387,14 +3477,14 @@
       ],
       "posted_at": "2026-11-27T11:39:31",
       "first_seen_at": "2026-11-27T21:32:29.835679",
-      "last_seen_at": "2026-12-21T20:34:57.968583"
+      "last_seen_at": "2026-12-22T20:29:10.657758"
     },
     {
       "id": 1178738,
       "title": "【日常实习】脑身系统评测实习生",
       "company": "千寻智能",
       "brand": "千寻智能",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3448,14 +3538,14 @@
       ],
       "posted_at": "2026-11-27T08:28:54.283000",
       "first_seen_at": "2026-11-27T21:30:18.914820",
-      "last_seen_at": "2026-12-21T19:25:00.234064"
+      "last_seen_at": "2026-12-22T19:23:00.325716"
     },
     {
       "id": 1178737,
       "title": "【日常实习】脑身系统评测实习生",
       "company": "千寻智能",
       "brand": "千寻智能",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3510,14 +3600,14 @@
       ],
       "posted_at": "2026-11-27T08:28:54.283000",
       "first_seen_at": "2026-11-27T21:30:12.884901",
-      "last_seen_at": "2026-12-21T19:31:27.495899"
+      "last_seen_at": "2026-12-22T19:29:28.758769"
     },
     {
       "id": 1178717,
       "title": "【日常实习】脑身系统评测实习生",
       "company": "千寻智能",
       "brand": "千寻智能",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
       "company_tags": [
         "unicorn",
         "foreign",
@@ -3574,14 +3664,14 @@
       ],
       "posted_at": "2026-11-27T08:28:54.283000",
       "first_seen_at": "2026-11-27T21:27:55.234271",
-      "last_seen_at": "2026-12-21T19:31:05.134672"
+      "last_seen_at": "2026-12-22T19:29:04.338477"
     },
     {
       "id": 1178601,
       "title": "图像大模型评测实习生",
       "company": "商汤科技",
       "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1YejAT1RjIjLWDU8g1pMHcx.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
       "company_tags": [
         "unicorn",
         "listed"
@@ -3635,7 +3725,7 @@
       ],
       "posted_at": "2026-11-27T03:19:42.861000",
       "first_seen_at": "2026-11-27T21:13:10.504183",
-      "last_seen_at": "2026-12-21T19:29:31.321646"
+      "last_seen_at": "2026-12-22T19:27:33.211521"
     },
     {
       "id": 1175016,
@@ -3694,313 +3784,7 @@
       ],
       "posted_at": "2026-11-26T00:00:00",
       "first_seen_at": "2026-11-26T19:56:36.167673",
-      "last_seen_at": "2026-12-21T20:24:55.560139"
-    },
-    {
-      "id": 1166485,
-      "title": "【实习】软件测试实习生(J20036)",
-      "company": "东软集团股份有限公司",
-      "brand": "东软集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22GRSm6riEG2MjOOG2mpsTm.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://neusoft-campus.zhiye.com/intern/detail?jobAdId=ce16f4a4-ab4d-40f4-9667-27767047f56f",
-      "status": "open",
-      "cities": [
-        "沈阳",
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "沈阳"
-        },
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "软件测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": "全日制在读学生，本科及以上学历，计算机相关专业",
-      "major_requirement": "计算机相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "在读学生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Java",
-        "C",
-        "C++",
-        "Android",
-        "测试理论和测试流程"
-      ],
-      "posted_at": "2026-11-23T10:33:47.860938",
-      "first_seen_at": "2026-11-23T23:23:50.547290",
-      "last_seen_at": "2026-12-21T22:03:23.835700"
-    },
-    {
-      "id": 1166026,
-      "title": "软件实习生",
-      "company": "福瑞泰克智能系统有限公司",
-      "brand": "福瑞泰克智能系统",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2XTVyg24Nmx11iDgxL13gNBI.png",
-      "company_tags": [
-        "unicorn",
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/freetech/42354#/job/07782ece-81ee-473d-8d15-8f947fb0d6aa",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "软件测试",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "通信工程",
-        "软件工程"
-      ],
-      "graduation_requirement": "学历：在读研究生",
-      "major_requirement": "汽车、软件工程、机电一体化、通信、电子、自动控制等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C语言开发",
-        "C编程基础",
-        "英语能力"
-      ],
-      "posted_at": "2026-11-23T10:00:27",
-      "first_seen_at": "2026-11-23T21:58:00.663832",
-      "last_seen_at": "2026-12-21T21:25:59.023535"
-    },
-    {
-      "id": 1168289,
-      "title": "游戏测试工程师",
-      "company": "网易游戏",
-      "brand": "网易游戏",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4879&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "游戏测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "本科或以上学历，专业不限；",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-11-23T09:24:32",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1168290,
-      "title": "游戏测试开发工程师",
-      "company": "网易互娱",
-      "brand": "网易互娱",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BnYAU4oi1M944HSAYuCEa.ico",
-      "company_tags": [],
-      "url": "https://campus.game.163.com/app/detail/index?id=4880&projectId=104",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "上海",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试开发",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机相关专业或有计算机相关项目经历，本科及以上学历；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "至少一门编程语言",
-        "数据结构",
-        "算法",
-        "操作系统",
-        "网络"
-      ],
-      "posted_at": "2026-11-23T09:24:25",
-      "first_seen_at": "2026-11-24T19:58:46.425442",
-      "last_seen_at": "2026-12-21T20:41:00.493235"
-    },
-    {
-      "id": 1164581,
-      "title": "软件测试技术类实习生_移动事业部",
-      "company": "亚信科技",
-      "brand": "亚信科技",
-      "company_logo_url": null,
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://xin.asiainfo.com:19583/webapps/ai-hr-tam-office-web/isLogin/job-details/70974",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "电子信息类",
-        "通信工程",
-        "计算机类"
-      ],
-      "graduation_requirement": "2027届毕业生，本科及以上学历，通信、计算机、电子信息等相关专业；",
-      "major_requirement": "通信、计算机、电子信息等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unlimited",
-      "experience_requirement": "不限",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "软件工程理论和基础测试理论",
-        "SQL写作能力",
-        "linux Shell脚本能力",
-        "AI工具"
-      ],
-      "posted_at": "2026-11-23T08:28:34",
-      "first_seen_at": "2026-11-23T19:43:05.321424",
-      "last_seen_at": "2026-12-21T20:03:04.133306"
+      "last_seen_at": "2026-12-22T21:14:24.497055"
     }
   ]
 }
