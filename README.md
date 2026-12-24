@@ -1,8 +1,8 @@
 # 2027 测试实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的测试方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **61** 个，每天自动更新。
+最近 30 天企业官网新发布的测试方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **62** 个，每天自动更新。
 
-最近更新：**2026-12-23**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-24**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>61</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">锦鲤求职 · 测试实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>62</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">锦鲤求职 · 测试实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/qa.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_qa_internship">
@@ -31,14 +31,14 @@
 ## 目录
 
 - [测试开发](#测试开发)（24）
-- [软件测试](#软件测试)（14）
-- [功能测试](#功能测试)（6）
+- [软件测试](#软件测试)（12）
+- [功能测试](#功能测试)（9）
 - [自动化测试](#自动化测试)（5）
+- [渗透测试](#渗透测试)（3）
 - [游戏测试](#游戏测试)（3）
 - [测试工程师](#测试工程师)（3）
-- [渗透测试](#渗透测试)（2）
 - [硬件测试](#硬件测试)（1）
-- [其他](#其他)（3）
+- [其他](#其他)（2）
 
 ## 测试开发
 
@@ -77,8 +77,6 @@
 | **软通动力** | **[【27届】软件测试工程师](https://jinliqiuzhi.com/jobs/1213912.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 西安 | 2026-12-17 | — |
 | **美团** | **[自动驾驶软件测试实习生](https://jinliqiuzhi.com/jobs/1212637.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 深圳 | 2026-12-16 | — |
 | **浪潮** | **[产品经理实习生（财税方向）](https://jinliqiuzhi.com/jobs/1206190.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 济南 | 2026-12-14 | — |
-| **希音** | **[AI产品研发实习生](https://jinliqiuzhi.com/jobs/1205104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | — | 2026-12-11 | — |
-| ↳ | **[AI产品研发实习生](https://jinliqiuzhi.com/jobs/1204886.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 广州 | 2026-12-11 | — |
 | **迈瑞医疗** | **[27届实验测试实习生（软件测试方向）(J19384)](https://jinliqiuzhi.com/jobs/1205785.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 深圳 | 2026-12-11 | — |
 | **原力灵机** | **[软件测试实习生](https://jinliqiuzhi.com/jobs/1201657.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-10 | — |
 | **东风汽车** | **[研发-座舱软件质量实习生](https://jinliqiuzhi.com/jobs/1199241.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%BD%AF%E4%BB%B6%E6%B5%8B%E8%AF%95)** | — | 2026-12-09 | — |
@@ -92,6 +90,9 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **作业帮** | **[测试实习生（D111957）](https://jinliqiuzhi.com/jobs/1222665.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-23 | — |
+| **Infineon** | **[UAT (User Acceptance Testing) & Logistics Operations Intern](https://jinliqiuzhi.com/jobs/1222161.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | 上海 | 2026-12-23 | — |
+| **Apple** | **[Software Development/iOS Accessibility QA Engineer Intern](https://jinliqiuzhi.com/jobs/1222106.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | — | 2026-12-23 | — |
 | **作业帮** | **[测试实习生（D111951）](https://jinliqiuzhi.com/jobs/1220935.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | — | 2026-12-22 | — |
 | **大众酷翼科技** | **[Hefei_Test Intern_43010083](https://jinliqiuzhi.com/jobs/1216393.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | 合肥 | 2026-12-18 | — |
 | **快手** | **[支付测试实习生-【电商】](https://jinliqiuzhi.com/jobs/1196122.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E5%8A%9F%E8%83%BD%E6%B5%8B%E8%AF%95)** | 杭州 | 2026-12-07 | — |
@@ -109,6 +110,14 @@
 | ↳ | **[测试实习生（武汉）](https://jinliqiuzhi.com/jobs/1178773.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95)** | 武汉 | 2026-11-27 | — |
 | **麦格纳** | **[ADAS ASW Bench Test Intern](https://jinliqiuzhi.com/jobs/1175016.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E8%87%AA%E5%8A%A8%E5%8C%96%E6%B5%8B%E8%AF%95)** | 上海 | 2026-11-26 | — |
 
+## 渗透测试
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **网易** | **[移动安全研究实习生（风控反作弊红队方向）](https://jinliqiuzhi.com/jobs/1222872.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 杭州 | 2026-12-23 | — |
+| **滴滴** | **[日常实习-测试开发实习生-国际化事业群【MJ021005】](https://jinliqiuzhi.com/jobs/1200585.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-09 | — |
+| **阿里巴巴** | **[日常实习生-智能体合规评测](https://jinliqiuzhi.com/jobs/1197860.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 杭州 | 2026-12-08 | — |
+
 ## 游戏测试
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -125,13 +134,6 @@
 | **千寻智能** | **[【日常实习】脑身系统评测实习生](https://jinliqiuzhi.com/jobs/1178737.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 北京 | 2026-11-27 | — |
 | **商汤科技** | **[图像大模型评测实习生](https://jinliqiuzhi.com/jobs/1178601.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B5%8B%E8%AF%95%E5%B7%A5%E7%A8%8B%E5%B8%88)** | 深圳 | 2026-11-27 | — |
 
-## 渗透测试
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **滴滴** | **[日常实习-测试开发实习生-国际化事业群【MJ021005】](https://jinliqiuzhi.com/jobs/1200585.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 北京 | 2026-12-09 | — |
-| **阿里巴巴** | **[日常实习生-智能体合规评测](https://jinliqiuzhi.com/jobs/1197860.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=%E6%B8%97%E9%80%8F%E6%B5%8B%E8%AF%95)** | 杭州 | 2026-12-08 | — |
-
 ## 硬件测试
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
@@ -142,7 +144,6 @@
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **趣丸** | **[AI质检实习生](https://jinliqiuzhi.com/jobs/1184326.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=other)** | 广州 | 2026-12-03 | — |
 | **快手** | **[音频评测实习生](https://jinliqiuzhi.com/jobs/1190240.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=other)** | 北京 | 2026-12-03 | — |
 | **字节跳动** | **[语音音频质量评测实习生 - AI数据与安全](https://jinliqiuzhi.com/jobs/1184677.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_qa_internship&utm_content=other)** | 北京 | 2026-12-02 | — |
 
