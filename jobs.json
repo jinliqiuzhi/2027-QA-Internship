@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26",
-  "from": "2026-11-27",
+  "updated": "2026-12-27",
+  "from": "2026-11-28",
   "jobs": [
     {
       "id": 1224493,
@@ -55,7 +55,7 @@
       ],
       "posted_at": "2026-12-24T07:35:47",
       "first_seen_at": "2026-12-24T20:36:26.215268",
-      "last_seen_at": "2026-12-25T20:34:26.251576"
+      "last_seen_at": "2026-12-26T20:32:26.628516"
     },
     {
       "id": 1224492,
@@ -109,7 +109,7 @@
       ],
       "posted_at": "2026-12-24T07:35:47",
       "first_seen_at": "2026-12-24T20:36:26.215268",
-      "last_seen_at": "2026-12-25T20:34:26.251576"
+      "last_seen_at": "2026-12-26T20:32:26.628516"
     },
     {
       "id": 1223847,
@@ -175,7 +175,7 @@
       ],
       "posted_at": "2026-12-24T01:00:25.366000",
       "first_seen_at": "2026-12-24T19:19:06.185195",
-      "last_seen_at": "2026-12-25T19:21:31.273861"
+      "last_seen_at": "2026-12-26T19:19:07.390907"
     },
     {
       "id": 1223851,
@@ -235,7 +235,7 @@
       ],
       "posted_at": "2026-12-23T23:32:15.500000",
       "first_seen_at": "2026-12-24T19:19:06.185195",
-      "last_seen_at": "2026-12-25T19:21:31.273861"
+      "last_seen_at": "2026-12-26T19:19:07.390907"
     },
     {
       "id": 1222872,
@@ -307,7 +307,7 @@
       ],
       "posted_at": "2026-12-23T02:23:00",
       "first_seen_at": "2026-12-23T20:49:05.492863",
-      "last_seen_at": "2026-12-25T21:04:23.313657"
+      "last_seen_at": "2026-12-26T21:02:59.436516"
     },
     {
       "id": 1222665,
@@ -360,7 +360,7 @@
       ],
       "posted_at": "2026-12-23T02:03:36",
       "first_seen_at": "2026-12-23T20:34:22.850241",
-      "last_seen_at": "2026-12-25T20:34:26.251576"
+      "last_seen_at": "2026-12-26T20:32:26.628516"
     },
     {
       "id": 1222161,
@@ -416,7 +416,7 @@
       ],
       "posted_at": "2026-12-22T22:56:41",
       "first_seen_at": "2026-12-23T19:39:43.826273",
-      "last_seen_at": "2026-12-25T20:07:45.120773"
+      "last_seen_at": "2026-12-26T19:53:42.776735"
     },
     {
       "id": 1222106,
@@ -462,7 +462,7 @@
       ],
       "posted_at": "2026-12-22T22:47:38.101000",
       "first_seen_at": "2026-12-23T19:33:09.002363",
-      "last_seen_at": "2026-12-25T20:16:22.502722"
+      "last_seen_at": "2026-12-26T20:22:42.776086"
     },
     {
       "id": 1220935,
@@ -508,7 +508,7 @@
       ],
       "posted_at": "2026-12-22T07:44:29",
       "first_seen_at": "2026-12-22T20:44:22.549964",
-      "last_seen_at": "2026-12-25T20:34:26.251576"
+      "last_seen_at": "2026-12-26T20:32:26.628516"
     },
     {
       "id": 1220939,
@@ -562,7 +562,7 @@
       ],
       "posted_at": "2026-12-22T02:36:09",
       "first_seen_at": "2026-12-22T20:44:22.549964",
-      "last_seen_at": "2026-12-25T20:34:26.251576"
+      "last_seen_at": "2026-12-26T20:32:26.628516"
     },
     {
       "id": 1219997,
@@ -622,7 +622,7 @@
       ],
       "posted_at": "2026-12-21T23:38:53.268000",
       "first_seen_at": "2026-12-22T19:20:07.545003",
-      "last_seen_at": "2026-12-25T19:22:06.590473"
+      "last_seen_at": "2026-12-26T19:20:00.748673"
     },
     {
       "id": 1219947,
@@ -684,7 +684,7 @@
       ],
       "posted_at": "2026-12-21T23:38:53.268000",
       "first_seen_at": "2026-12-22T19:19:32.875833",
-      "last_seen_at": "2026-12-25T19:21:32.025801"
+      "last_seen_at": "2026-12-26T19:19:28.232571"
     },
     {
       "id": 1219938,
@@ -746,7 +746,7 @@
       ],
       "posted_at": "2026-12-21T23:38:53.268000",
       "first_seen_at": "2026-12-22T19:19:30.695335",
-      "last_seen_at": "2026-12-25T19:21:30.304508"
+      "last_seen_at": "2026-12-26T19:19:26.395424"
     },
     {
       "id": 1220768,
@@ -803,7 +803,7 @@
       ],
       "posted_at": "2026-12-21T18:03:35",
       "first_seen_at": "2026-12-22T20:27:18.934545",
-      "last_seen_at": "2026-12-25T20:39:07.856870"
+      "last_seen_at": "2026-12-26T20:26:44.865614"
     },
     {
       "id": 1219420,
@@ -871,7 +871,7 @@
       ],
       "posted_at": "2026-12-21T10:42:01",
       "first_seen_at": "2026-12-21T22:26:45.866522",
-      "last_seen_at": "2026-12-25T22:25:46.658954"
+      "last_seen_at": "2026-12-26T22:25:44.582270"
     },
     {
       "id": 1216393,
@@ -937,7 +937,7 @@
       ],
       "posted_at": "2026-12-18T05:06:39",
       "first_seen_at": "2026-12-18T21:02:37.472920",
-      "last_seen_at": "2026-12-25T21:05:47.757572"
+      "last_seen_at": "2026-12-26T21:03:24.802743"
     },
     {
       "id": 1213912,
@@ -1007,7 +1007,7 @@
       ],
       "posted_at": "2026-12-17T02:12:21",
       "first_seen_at": "2026-12-17T19:31:17.188970",
-      "last_seen_at": "2026-12-25T20:56:23.473511"
+      "last_seen_at": "2026-12-26T20:41:05.663245"
     },
     {
       "id": 1213541,
@@ -1066,7 +1066,7 @@
       ],
       "posted_at": "2026-12-17T00:35:55.623000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-25T19:21:31.273861"
+      "last_seen_at": "2026-12-26T19:19:07.390907"
     },
     {
       "id": 1213542,
@@ -1130,7 +1130,7 @@
       ],
       "posted_at": "2026-12-17T00:35:50.484000",
       "first_seen_at": "2026-12-17T19:18:58.724229",
-      "last_seen_at": "2026-12-25T19:21:31.273861"
+      "last_seen_at": "2026-12-26T19:19:07.390907"
     },
     {
       "id": 1213588,
@@ -1195,7 +1195,7 @@
       ],
       "posted_at": "2026-12-16T19:41:18.211000",
       "first_seen_at": "2026-12-17T19:19:39.756672",
-      "last_seen_at": "2026-12-25T19:22:06.590473"
+      "last_seen_at": "2026-12-26T19:20:00.748673"
     },
     {
       "id": 1213553,
@@ -1261,7 +1261,7 @@
       ],
       "posted_at": "2026-12-16T19:41:18.211000",
       "first_seen_at": "2026-12-17T19:19:15.391385",
-      "last_seen_at": "2026-12-25T19:21:32.025801"
+      "last_seen_at": "2026-12-26T19:19:28.232571"
     },
     {
       "id": 1213000,
@@ -1321,7 +1321,7 @@
       ],
       "posted_at": "2026-12-16T06:22:35",
       "first_seen_at": "2026-12-16T22:28:44.273978",
-      "last_seen_at": "2026-12-25T22:38:29.220029"
+      "last_seen_at": "2026-12-26T22:38:51.380712"
     },
     {
       "id": 1212637,
@@ -1376,7 +1376,7 @@
       "skills": [],
       "posted_at": "2026-12-15T19:32:39",
       "first_seen_at": "2026-12-16T21:00:22.910638",
-      "last_seen_at": "2026-12-25T20:39:07.856870"
+      "last_seen_at": "2026-12-26T20:26:44.865614"
     },
     {
       "id": 1209972,
@@ -1434,7 +1434,7 @@
       ],
       "posted_at": "2026-12-14T19:27:22",
       "first_seen_at": "2026-12-15T20:34:56.473923",
-      "last_seen_at": "2026-12-25T20:39:07.856870"
+      "last_seen_at": "2026-12-26T20:26:44.865614"
     },
     {
       "id": 1206190,
@@ -1489,7 +1489,7 @@
       ],
       "posted_at": "2026-12-14T09:09:00",
       "first_seen_at": "2026-12-14T19:00:59.616549",
-      "last_seen_at": "2026-12-25T19:01:07.571941"
+      "last_seen_at": "2026-12-26T19:01:09.128856"
     },
     {
       "id": 1207675,
@@ -1561,7 +1561,7 @@
       ],
       "posted_at": "2026-12-14T06:23:28",
       "first_seen_at": "2026-12-14T20:58:36.327268",
-      "last_seen_at": "2026-12-25T20:40:42.190119"
+      "last_seen_at": "2026-12-26T20:46:22.475266"
     },
     {
       "id": 1208313,
@@ -1630,7 +1630,7 @@
       ],
       "posted_at": "2026-12-14T05:48:59",
       "first_seen_at": "2026-12-14T22:13:40.525687",
-      "last_seen_at": "2026-12-25T22:12:23.149064"
+      "last_seen_at": "2026-12-26T22:12:22.584083"
     },
     {
       "id": 1207120,
@@ -1705,7 +1705,7 @@
       ],
       "posted_at": "2026-12-14T01:44:47",
       "first_seen_at": "2026-12-14T19:54:55.787262",
-      "last_seen_at": "2026-12-25T20:09:01.792282"
+      "last_seen_at": "2026-12-26T20:05:06.180421"
     },
     {
       "id": 1205785,
@@ -1768,7 +1768,7 @@
       ],
       "posted_at": "2026-12-11T03:47:09",
       "first_seen_at": "2026-12-12T03:10:00.306541",
-      "last_seen_at": "2026-12-25T22:05:09.516734"
+      "last_seen_at": "2026-12-26T22:04:41.579099"
     },
     {
       "id": 1204662,
@@ -1825,7 +1825,7 @@
       ],
       "posted_at": "2026-12-10T19:16:36",
       "first_seen_at": "2026-12-11T20:04:51.614025",
-      "last_seen_at": "2026-12-25T21:04:23.313657"
+      "last_seen_at": "2026-12-26T21:02:59.436516"
     },
     {
       "id": 1205079,
@@ -1869,7 +1869,7 @@
       "skills": [],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:52:13.989904",
-      "last_seen_at": "2026-12-25T21:16:21.990969"
+      "last_seen_at": "2026-12-26T21:18:24.540069"
     },
     {
       "id": 1209339,
@@ -1937,7 +1937,7 @@
       ],
       "posted_at": "2026-12-09T22:05:01.232000",
       "first_seen_at": "2026-12-15T19:25:12.257816",
-      "last_seen_at": "2026-12-25T19:25:51.533133"
+      "last_seen_at": "2026-12-26T19:23:54.401626"
     },
     {
       "id": 1209110,
@@ -2007,7 +2007,7 @@
       ],
       "posted_at": "2026-12-09T22:05:01.232000",
       "first_seen_at": "2026-12-15T19:24:12.027726",
-      "last_seen_at": "2026-12-25T19:24:53.536999"
+      "last_seen_at": "2026-12-26T19:22:51.803907"
     },
     {
       "id": 1201657,
@@ -2069,7 +2069,7 @@
       ],
       "posted_at": "2026-12-09T19:25:04.816000",
       "first_seen_at": "2026-12-10T19:08:13.594649",
-      "last_seen_at": "2026-12-25T19:07:56.839240"
+      "last_seen_at": "2026-12-26T19:05:04.736795"
     },
     {
       "id": 1200584,
@@ -2133,7 +2133,7 @@
       ],
       "posted_at": "2026-12-09T10:04:12",
       "first_seen_at": "2026-12-09T20:46:16.381529",
-      "last_seen_at": "2026-12-25T20:40:42.190119"
+      "last_seen_at": "2026-12-26T20:46:22.475266"
     },
     {
       "id": 1199241,
@@ -2182,7 +2182,7 @@
       ],
       "posted_at": "2026-12-09T06:58:11",
       "first_seen_at": "2026-12-09T19:27:22.950929",
-      "last_seen_at": "2026-12-25T19:26:35.519969"
+      "last_seen_at": "2026-12-26T19:26:42.134053"
     },
     {
       "id": 1196364,
@@ -2235,7 +2235,7 @@
       ],
       "posted_at": "2026-12-08T02:23:31.139000",
       "first_seen_at": "2026-12-08T19:01:26.101340",
-      "last_seen_at": "2026-12-25T19:01:43.999365"
+      "last_seen_at": "2026-12-26T19:01:46.131851"
     },
     {
       "id": 1198488,
@@ -2291,7 +2291,7 @@
       ],
       "posted_at": "2026-12-08T02:13:42",
       "first_seen_at": "2026-12-08T21:01:39.175527",
-      "last_seen_at": "2026-12-25T21:04:23.313657"
+      "last_seen_at": "2026-12-26T21:02:59.436516"
     },
     {
       "id": 1197860,
@@ -2373,7 +2373,7 @@
       ],
       "posted_at": "2026-12-08T02:00:19",
       "first_seen_at": "2026-12-08T20:21:57.672192",
-      "last_seen_at": "2026-12-25T20:09:01.792282"
+      "last_seen_at": "2026-12-26T20:05:06.180421"
     },
     {
       "id": 1196579,
@@ -2444,7 +2444,7 @@
       ],
       "posted_at": "2026-12-08T00:29:44.440000",
       "first_seen_at": "2026-12-08T19:10:14.548674",
-      "last_seen_at": "2026-12-25T19:16:40.539493"
+      "last_seen_at": "2026-12-26T19:18:45.924894"
     },
     {
       "id": 1196122,
@@ -2502,7 +2502,7 @@
       ],
       "posted_at": "2026-12-07T02:19:32",
       "first_seen_at": "2026-12-07T21:09:58.591318",
-      "last_seen_at": "2026-12-25T21:00:25.434034"
+      "last_seen_at": "2026-12-26T20:25:17.659185"
     },
     {
       "id": 1193047,
@@ -2566,7 +2566,7 @@
       ],
       "posted_at": "2026-12-04T06:16:48",
       "first_seen_at": "2026-12-04T20:45:58.042711",
-      "last_seen_at": "2026-12-25T20:40:42.190119"
+      "last_seen_at": "2026-12-26T20:46:22.475266"
     },
     {
       "id": 1193845,
@@ -2624,7 +2624,7 @@
       ],
       "posted_at": "2026-12-03T21:34:38.623000",
       "first_seen_at": "2026-12-05T19:29:22.087482",
-      "last_seen_at": "2026-12-25T19:21:31.273861"
+      "last_seen_at": "2026-12-26T19:19:07.390907"
     },
     {
       "id": 1192430,
@@ -2674,7 +2674,7 @@
       "skills": [],
       "posted_at": "2026-12-03T19:52:12.275000",
       "first_seen_at": "2026-12-04T19:55:24.439928",
-      "last_seen_at": "2026-12-25T19:39:29.945521"
+      "last_seen_at": "2026-12-26T19:38:13.186168"
     },
     {
       "id": 1190240,
@@ -2740,7 +2740,7 @@
       ],
       "posted_at": "2026-12-03T04:49:23",
       "first_seen_at": "2026-12-03T18:43:02.105825",
-      "last_seen_at": "2026-12-25T21:00:25.434034"
+      "last_seen_at": "2026-12-26T20:25:17.659185"
     },
     {
       "id": 1186532,
@@ -2801,64 +2801,7 @@
       ],
       "posted_at": "2026-12-02T16:00:00",
       "first_seen_at": "2026-12-03T16:49:41.334451",
-      "last_seen_at": "2026-12-25T20:13:21.435678"
-    },
-    {
-      "id": 1187435,
-      "title": "【Intern】AI测试与评测实习生",
-      "company": "安徽均胜汽车",
-      "brand": "安徽均胜汽车",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2Tr2YV4sISCrTxGcs48eF8D.png",
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/joyson/94311#/job/fa98395f-2392-4c31-86e5-33584b284aae",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "数据科学",
-        "人工智能",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "本科及以上学历在读，硕士在读优先；",
-      "major_requirement": "专业不限，计算机、软件工程、人工智能、数据科学等相关专业优先。",
-      "major_status": "unrestricted",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "ChatGPT、Claude、Copilot、DeepSeek等主流AI工具",
-        "软件测试基本流程",
-        "编写测试用例",
-        "提交缺陷",
-        "Excel",
-        "数据整理",
-        "基础统计分析",
-        "逻辑分析能力",
-        "问题定位能力",
-        "文档编写能力"
-      ],
-      "posted_at": "2026-12-02T01:42:40",
-      "first_seen_at": "2026-12-03T17:35:27.370293",
-      "last_seen_at": "2026-12-23T19:48:25.801755"
+      "last_seen_at": "2026-12-26T19:59:13.152153"
     },
     {
       "id": 1219680,
@@ -2925,7 +2868,7 @@
       ],
       "posted_at": "2026-12-01T21:45:17.098000",
       "first_seen_at": "2026-12-22T19:07:02.071404",
-      "last_seen_at": "2026-12-25T19:09:07.038429"
+      "last_seen_at": "2026-12-26T19:07:06.705863"
     },
     {
       "id": 1184677,
@@ -2998,7 +2941,7 @@
       ],
       "posted_at": "2026-12-01T20:47:04.785000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-25T19:16:40.539493"
+      "last_seen_at": "2026-12-26T19:18:45.924894"
     },
     {
       "id": 1186359,
@@ -3056,7 +2999,7 @@
       ],
       "posted_at": "2026-12-01T19:08:44",
       "first_seen_at": "2026-12-03T16:42:36.263515",
-      "last_seen_at": "2026-12-25T20:07:45.120773"
+      "last_seen_at": "2026-12-26T19:53:42.776735"
     },
     {
       "id": 1187714,
@@ -3110,7 +3053,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T17:46:52.091713",
-      "last_seen_at": "2026-12-25T20:20:54.353129"
+      "last_seen_at": "2026-12-26T20:24:22.660296"
     },
     {
       "id": 1184684,
@@ -3187,7 +3130,7 @@
       ],
       "posted_at": "2026-12-01T00:06:50.731000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-25T19:16:40.539493"
+      "last_seen_at": "2026-12-26T19:18:45.924894"
     },
     {
       "id": 1189301,
@@ -3249,7 +3192,7 @@
       "skills": [],
       "posted_at": "2026-11-30T23:20:09",
       "first_seen_at": "2026-12-03T18:07:54.050880",
-      "last_seen_at": "2026-12-25T20:39:07.856870"
+      "last_seen_at": "2026-12-26T20:26:44.865614"
     },
     {
       "id": 1183187,
@@ -3303,381 +3246,7 @@
       ],
       "posted_at": "2026-11-30T12:13:03",
       "first_seen_at": "2026-11-30T21:38:17.965433",
-      "last_seen_at": "2026-12-25T19:49:27.995764"
-    },
-    {
-      "id": 1178772,
-      "title": "测试实习生（上海）",
-      "company": "广立微",
-      "brand": "广立微",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2qD07AhhJBtWRlHTxLfTB.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/semitronix/140042#/job/49884372-7663-42b9-8ecc-f98d91ec6e47",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "自动化测试",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "电子信息类",
-        "微电子科学与工程",
-        "电磁场与无线技术"
-      ],
-      "graduation_requirement": "光学、电磁场、无线电物理、微电子、硅光相关在读硕士",
-      "major_requirement": "光学、电磁场、无线电物理、微电子、硅光相关在读硕士",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "电磁波基础",
-        "FDE 本征模式求解",
-        "FDTD 时域有限差分基本原理",
-        "硅光无源器件仿真",
-        "Python",
-        "数据处理",
-        "绘图",
-        "简单自动化脚本"
-      ],
-      "posted_at": "2026-11-27T11:40:33",
-      "first_seen_at": "2026-11-27T21:32:29.835679",
-      "last_seen_at": "2026-12-25T20:28:54.035926"
-    },
-    {
-      "id": 1178773,
-      "title": "测试实习生（武汉）",
-      "company": "广立微",
-      "brand": "广立微",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2qD07AhhJBtWRlHTxLfTB.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/semitronix/140042#/job/be378d23-e770-4edf-aa9b-6987581e5bd0",
-      "status": "open",
-      "cities": [
-        "武汉"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "武汉"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "自动化测试",
-      "education_min": "master",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "通信",
-        "半导体/电子"
-      ],
-      "majors": [
-        "电子信息类",
-        "微电子科学与工程",
-        "电磁场与无线技术"
-      ],
-      "graduation_requirement": "光学、电磁场、无线电物理、微电子、硅光相关在读硕士；",
-      "major_requirement": "光学、电磁场、无线电物理、微电子、硅光相关在读硕士；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "电磁波基础",
-        "FDE 本征模式求解",
-        "FDTD 时域有限差分基本原理",
-        "硅光无源器件仿真",
-        "Python",
-        "数据处理",
-        "绘图",
-        "简单自动化脚本"
-      ],
-      "posted_at": "2026-11-27T11:39:31",
-      "first_seen_at": "2026-11-27T21:32:29.835679",
-      "last_seen_at": "2026-12-25T20:28:54.035926"
-    },
-    {
-      "id": 1178738,
-      "title": "【日常实习】脑身系统评测实习生",
-      "company": "千寻智能",
-      "brand": "千寻智能",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://nwd4iy9rd2s.jobs.feishu.cn/campusofSpiritAI/position/7712764237236308274/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "自动化",
-        "机器人工程",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "全日制本科及以上在读学生，计算机科学与技术、人工智能、自动化、机器人工程等相关专业，2028 届及之后的毕业生优先。",
-      "major_requirement": "计算机科学与技术、人工智能、自动化、机器人工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "书面表达能力",
-        "技术文档和测试用例"
-      ],
-      "posted_at": "2026-11-27T08:28:54.283000",
-      "first_seen_at": "2026-11-27T21:30:18.914820",
-      "last_seen_at": "2026-12-25T19:24:51.525662"
-    },
-    {
-      "id": 1178737,
-      "title": "【日常实习】脑身系统评测实习生",
-      "company": "千寻智能",
-      "brand": "千寻智能",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://nwd4iy9rd2s.jobs.feishu.cn/campusofSpiritAI/position/7712764237236308274/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "自动化",
-        "机器人工程",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "全日制本科及以上在读学生，计算机科学与技术、人工智能、自动化、机器人工程等相关专业，2028 届及之后的毕业生优先。",
-      "major_requirement": "计算机科学与技术、人工智能、自动化、机器人工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "书面表达能力",
-        "技术文档和测试用例",
-        "沟通表达能力"
-      ],
-      "posted_at": "2026-11-27T08:28:54.283000",
-      "first_seen_at": "2026-11-27T21:30:12.884901",
-      "last_seen_at": "2026-12-25T19:31:25.120037"
-    },
-    {
-      "id": 1178717,
-      "title": "【日常实习】脑身系统评测实习生",
-      "company": "千寻智能",
-      "brand": "千寻智能",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4xr0R21i7Dtwg2qrS12YE5X.png",
-      "company_tags": [
-        "unicorn",
-        "foreign",
-        "ai_startup"
-      ],
-      "url": "https://nwd4iy9rd2s.jobs.feishu.cn/campusofSpiritAI/position/7712764237236308274/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "功能测试",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "人工智能",
-        "自动化",
-        "机器人工程",
-        "计算机科学与技术"
-      ],
-      "graduation_requirement": "全日制本科及以上在读学生，计算机科学与技术、人工智能、自动化、机器人工程等相关专业，2028 届及之后的毕业生优先。",
-      "major_requirement": "计算机科学与技术、人工智能、自动化、机器人工程等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "技术文档",
-        "测试用例",
-        "书面表达能力",
-        "沟通表达能力",
-        "轻量工具、脚本和 Agent 的开发与验证"
-      ],
-      "posted_at": "2026-11-27T08:28:54.283000",
-      "first_seen_at": "2026-11-27T21:27:55.234271",
-      "last_seen_at": "2026-12-25T19:31:05.090315"
-    },
-    {
-      "id": 1178601,
-      "title": "图像大模型评测实习生",
-      "company": "商汤科技",
-      "brand": "商汤科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2BdMVe1s4OJ02SOtvXLAEZD.png",
-      "company_tags": [
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://sensetime.jobs.feishu.cn/edu/position/7712685209326176539/detail",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "测试",
-      "category_l3": "测试工程师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "人工智能",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、人工智能、计算机视觉、软件工程、数学等相关专业本科及以上学历，具有扎实的数据结构、算法及系统基础。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "数据结构、算法及系统基础",
-        "Python 开发能力",
-        "Linux 常用命令",
-        "文生图、LLM-as-Judge、Benchmark 等相关概念",
-        "Claude Code、Cursor、Hermes等AI编程工具"
-      ],
-      "posted_at": "2026-11-27T03:19:42.861000",
-      "first_seen_at": "2026-11-27T21:13:10.504183",
-      "last_seen_at": "2026-12-25T19:29:37.111282"
+      "last_seen_at": "2026-12-26T19:49:59.019584"
     }
   ]
 }
